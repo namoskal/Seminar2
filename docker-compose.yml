@@ -1,0 +1,20 @@
+services:
+  db:
+    build:
+      context: ./pg
+      dockerfile: Dockerfile
+    container_name: pg17_ru
+    environment:
+      POSTGRES_PASSWORD: postgres
+      LANG: ru_RU.UTF-8
+      LC_ALL: ru_RU.UTF-8
+      # Фиксируем host-аутентификацию SCRAM, чтобы не зависеть от дефолтов:
+      POSTGRES_HOST_AUTH_METHOD: scram-sha-256
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./pg/initdb:/docker-entrypoint-initdb.d:ro
+
+volumes:
+  pgdata:
