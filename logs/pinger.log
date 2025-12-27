@@ -1,0 +1,191 @@
+2025-12-13T09:02:04Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:02:14Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:02:24Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:02:34Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:02:44Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:02:54Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:03:04Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:03:14Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:03:24Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:03:34Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:03:44Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:03:54Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:04:04Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:04:14Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:04:40Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:04:50Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:05:00Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:05:10Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:05:20Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:05:30Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:05:40Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:05:50Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:06:00Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:06:10Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:06:20Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:06:30Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:06:40Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:06:50Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:07:00Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:07:10Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:07:20Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:08:57Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:09:07Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:09:17Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:09:27Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:09:37Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:09:47Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:09:57Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:10:07Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:10:17Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:10:27Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:10:37Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:10:47Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:10:57Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:11:07Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:11:17Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:11:27Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:11:37Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:11:47Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:11:57Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:12:07Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:12:17Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:12:27Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:12:34Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:12:44Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:12:55Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:13:04Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:13:14Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:13:24Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:13:34Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:13:44Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:13:54Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:14:04Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:14:14Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:14:24Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:14:34Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:14:44Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:14:54Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:15:05Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:15:14Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:15:24Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:15:34Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 127.0.0.1:5432 (127.0.0.1): dial error: dial tcp 127.0.0.1:5432: connect: connection refused
+2025-12-13T09:16:21Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:16:31Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:16:41Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:16:51Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:17:01Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:17:11Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:17:21Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:17:31Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:17:41Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:17:51Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:18:01Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:18:11Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:18:21Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:18:31Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:18:41Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:18:51Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:19:01Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:19:11Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:19:21Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:19:31Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:19:41Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:19:51Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:20:01Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:20:11Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:20:21Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:20:31Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:21:09Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:21:19Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:21:29Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:21:39Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:21:49Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:21:59Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:22:09Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:22:19Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:22:29Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:22:39Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:22:49Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:22:59Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:23:09Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:23:19Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:23:29Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:23:39Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:23:49Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:23:59Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:24:09Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:24:19Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:24:29Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:24:39Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:24:49Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:24:59Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:25:09Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:25:19Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:25:29Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:25:39Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: 172.18.0.3:5432 (db): failed SASL auth: ВАЖНО: пользователь "appuser" не прошёл проверку подлинности (по паролю) (SQLSTATE 28P01)
+2025-12-13T09:26:29Z DB ping FAILED: failed to connect to `user=appuser database=seminar1`: hostname resolving error: lookup db on 127.0.0.11:53: no such host
+2025-12-13T09:26:39Z DB ping OK
+2025-12-13T09:26:39Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:26:49Z DB ping OK
+2025-12-13T09:26:49Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:26:59Z DB ping OK
+2025-12-13T09:26:59Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:27:09Z DB ping OK
+2025-12-13T09:27:09Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:27:19Z DB ping OK
+2025-12-13T09:27:19Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:27:29Z DB ping OK
+2025-12-13T09:27:29Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:27:39Z DB ping OK
+2025-12-13T09:27:39Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:27:49Z DB ping OK
+2025-12-13T09:27:49Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:27:59Z DB ping OK
+2025-12-13T09:27:59Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:28:09Z DB ping OK
+2025-12-13T09:28:09Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:28:19Z DB ping OK
+2025-12-13T09:28:19Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:28:29Z DB ping OK
+2025-12-13T09:28:29Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:28:39Z DB ping OK
+2025-12-13T09:28:39Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:28:49Z DB ping OK
+2025-12-13T09:28:49Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:28:59Z DB ping OK
+2025-12-13T09:28:59Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:29:09Z DB ping OK
+2025-12-13T09:29:09Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:29:19Z DB ping OK
+2025-12-13T09:29:19Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:29:29Z DB ping OK
+2025-12-13T09:29:29Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:29:39Z DB ping OK
+2025-12-13T09:29:39Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:29:49Z DB ping OK
+2025-12-13T09:29:49Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:29:59Z DB ping OK
+2025-12-13T09:29:59Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:30:09Z DB ping OK
+2025-12-13T09:30:09Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:30:19Z DB ping OK
+2025-12-13T09:30:19Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:30:29Z DB ping OK
+2025-12-13T09:30:29Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:30:39Z DB ping OK
+2025-12-13T09:30:39Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:30:49Z DB ping OK
+2025-12-13T09:30:49Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:30:59Z DB ping OK
+2025-12-13T09:30:59Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:31:09Z DB ping OK
+2025-12-13T09:31:09Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:31:19Z DB ping OK
+2025-12-13T09:31:19Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:31:30Z DB ping OK
+2025-12-13T09:31:30Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:31:40Z DB ping OK
+2025-12-13T09:31:40Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+2025-12-13T09:31:50Z DB ping OK
+2025-12-13T09:31:50Z VERSION: PostgreSQL 17.7 (Debian 17.7-3.pgdg12+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit

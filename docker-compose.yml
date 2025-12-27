@@ -8,13 +8,24 @@ services:
       POSTGRES_PASSWORD: postgres
       LANG: ru_RU.UTF-8
       LC_ALL: ru_RU.UTF-8
-      # Фиксируем host-аутентификацию SCRAM, чтобы не зависеть от дефолтов:
       POSTGRES_HOST_AUTH_METHOD: scram-sha-256
     ports:
       - "5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./pg/initdb:/docker-entrypoint-initdb.d:ro
+
+  pinger:
+    build:
+      context: ./pinger
+      dockerfile: Dockerfile
+    container_name: pg_pinger
+    env_file:
+      - ./pinger/pinger.env
+    volumes:
+      - ./logs:/logs
+    depends_on:
+      - db
 
 volumes:
   pgdata:
